@@ -1,0 +1,34 @@
+creative_concept_task:
+  description: >
+    Criar um conceito visual completo para {topic}, incluindo paleta de cores, tipografia sugerida,
+    estilo de imagens e ideias gerais para composição.
+    O conceito deve ser inovador e coerente com a mensagem que se deseja transmitir.
+  expected_output: >
+    Um documento descrevendo detalhadamente:
+    - Paleta de cores sugerida (com códigos HEX)
+    - Tipografias recomendadas
+    - Estilo visual geral
+    - Inspirações ou referências visuais
+    - Estrutura de layout
+  agent: creative_director
+
+design_creation_task:
+  description: >
+    Produzir o design com base no conceito aprovado para {topic}, respeitando dimensões e especificações
+    técnicas da plataforma de destino (ex.: Instagram, Stories, Post de Blog).
+    Garantir qualidade visual, legibilidade e harmonia entre os elementos.
+  expected_output: >
+    Arquivo de design pronto no Canva (link editável e link de download se disponível),
+    acompanhado de uma breve descrição das decisões criativas tomadas.
+  agent: graphic_designer
+
+copywriting_task:
+  description: >
+    Criar textos curtos e impactantes para o design de {topic}, incluindo título principal, subtítulo e
+    call to action, garantindo que estejam alinhados ao tom visual e à mensagem da peça.
+  expected_output: >
+    Um conjunto de textos prontos para inserção no design, incluindo:
+    - Título principal
+    - Subtítulo (se aplicável)
+    - Call to Action (CTA)
+  agent: copywriter_design
